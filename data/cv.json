@@ -1,0 +1,43 @@
+{
+  "nim": "250010006",
+  "nama": "I Putu Agus Oka Sastrawan",
+  "tempat_lahir": "Nongan",
+  "tanggal_lahir": "05 Oktober 2006",
+  "alamat": "Jalan Waribang Gang 1 No 2",
+  "telepon": "0881037341722",
+  "email": "Kaagus37@gmail.com",
+  "status": "Mahasiswa",
+  "deskripsi": "Saya adalah pribadi yang disiplin dan konsisten, mudah berkomunikasi, dan mampu bekerja secara mandiri maupun dalam tim.",
+  "pendidikan": [
+    {
+      "tahun": "2013–2019",
+      "sekolah": "SD Negeri 1 Nongan",
+      "keterangan": "Menempuh pendidikan sekolah dasar."
+    },
+    {
+      "tahun": "2019–2022",
+      "sekolah": "SMP Negeri 1 Rendang",
+      "keterangan": "Menempuh pendidikan sekolah menengah pertama."
+    },
+    {
+      "tahun": "2022–2025",
+      "sekolah": "SMK TI BALI GLOBAL KLUNGKUNG",
+      "keterangan": "Menempuh pendidikan sekolah menengah kejuruan."
+    }
+  ],
+  "organisasi": {
+    "nama": "Stikom Bali Musik Comunity",
+    "jabatan": "Design Kreative",
+    "periode": "2025/2026"
+  },
+  "hobi": [
+    "Menggambar",
+    "Teknologi",
+    "Makan"
+  ],
+  "cita_cita": {
+    "judul": "Menjadi Profesional di Bidang Teknologi",
+    "deskripsi": "Saya ingin terus menekuni kemampuan dan pengetahuan agar dapat menghasilkan karya yang bermanfaat bagi masyarakat."
+  },
+  "foto": "assets/profile.jpg"
+}
